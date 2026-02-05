@@ -31,7 +31,7 @@ We need a robust deployment pipeline for a web applications that ensures:
 ---
 
 ## Project Structure
-project3-kuebernetes-app/
+project3-kubernetes-app/
                          main.py
           |
    Dockerfile
@@ -48,7 +48,7 @@ project3-kuebernetes-app/
 1. Build docker image inside Minikube
 
 ```bash 
-eval $(/c/Users/abc/Downloads/minkiube.exe docker-env)
+eval $(minikube docker-env)
 docker build -t project3-app:v1 .
 ```
 2. Deploy App
@@ -61,7 +61,7 @@ kubectl get svc
 
 3. Access App in Browser
 ``` bash
-/c/Users/abc/Downloads/minikube.exe service project3-service
+service project3-service
 ```
 
 Or via port-forward
@@ -69,6 +69,7 @@ Or via port-forward
 kubectl port-forward svc/project3-service 8000:8000
 #Open http://localhost:8000
 ```
+---
 
 ## Phase 2 - Portfolio-Ready Features
 1. Rolling Updates (Zero Downtime)
@@ -102,7 +103,7 @@ kubectl get events --sort-by=.metadata.creationTimestamp
 ```
 5. Access update app
 ```bash
-/c/Users/abc/Downloads/minikube.exe service project3-service 
+service project3-service 
 ```
 
 ## Screenshots 
@@ -121,7 +122,7 @@ kubectl get events --sort-by=.metadata.creationTimestamp
 2. Clone this repo:
 ```bash
 git clone 
-https://github.com/<your-username>/project3-k8s-app.git
+https://github.com/<your-username>/project3-kubernetes-app.git
 cd project3-k8s-app
 ```
 3. Follow Phase 1 commands to deploy
@@ -131,4 +132,4 @@ cd project3-k8s-app
 - Demonstrates real-world kubernetes deployment skills
 - Show ability to update, scale, and maintain apps with zero downtime
 - Debugging & logs provide visibility into running pods 
-- Perfect for portfolio or intervies demonstration
+- Perfect for portfolio or interviews demonstration
