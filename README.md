@@ -122,7 +122,8 @@ service project3-service
 2. Clone this repo:
 ```bash
 git clone 
-https://github.com/<your-username>/project3-kubernetes-app.git
+https://github.com/uzairchini555-gif/project3-kubernetes-app.git
+
 cd project3-k8s-app
 ```
 3. Follow Phase 1 commands to deploy
